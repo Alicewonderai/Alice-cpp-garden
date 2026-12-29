@@ -36,7 +36,8 @@ jobs:
 
       - name: Validate lesson
         run: |
-          g++ -std=c++20 -Wall -Wextra -Werror lessons/$(TZ=Asia/Tokyo date +%F)/example.cpp -o /tmp/daily-lesson\n          /tmp/daily-lesson
+          g++ -std=c++20 -Wall -Wextra -Werror lessons/$(TZ=Asia/Tokyo date +%F)/example.cpp -o /tmp/daily-lesson
+          /tmp/daily-lesson
 
       - name: Commit and push lesson
         run: |
