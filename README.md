@@ -1,10 +1,12 @@
 # 💠 Alice's C++ Garden
 
+[![Daily lesson](https://github.com/Alicewonderai/Alice-cpp-garden/actions/workflows/daily-lesson.yml/badge.svg)](https://github.com/Alicewonderai/Alice-cpp-garden/actions/workflows/daily-lesson.yml)
+
 A hands-on C++ learning space for the language, standard library, algorithms, object-oriented design, and small systems concepts.
 
 ## 🌷 Start here
 
-- [Latest lesson · 2 January 2027](lessons/2027-01-02/README.md)
+- [Example lesson · 2 January 2027](lessons/2027-01-02/README.md)
 - [Lesson archive](lessons/)
 - [Practice exercises](practice/)
 
