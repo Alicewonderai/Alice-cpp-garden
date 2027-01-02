@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Create or complete one dated, compile-ready daily lesson; safe to run more than once."""
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import argparse
 
@@ -8,7 +9,7 @@ LESSONS = [["Variables and types","C++ is statically typed. Use int for whole nu
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--date", default=date.today().isoformat())
+    parser.add_argument("--date", default=datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat())
     args = parser.parse_args()
     lesson_date = date.fromisoformat(args.date)
     title, explanation, example, challenge = LESSONS[lesson_date.toordinal() % len(LESSONS)]
